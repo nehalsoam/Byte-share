@@ -137,3 +137,5 @@ Each classroom contains its own collection of study materials, making it simple 
 # 👨‍💻 Developed By
 
 **Aditya Manchandani**
+**Nehal Singh Soam**
+**Ramya Sharma**
